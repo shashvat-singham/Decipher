@@ -1,0 +1,17 @@
+node_modules
+.next
+out
+dist
+.git
+.gitignore
+npm-debug.log*
+Dockerfile
+.dockerignore
+docker-compose.yml
+README.md
+LICENSE
+.env*
+.vercel
+.vscode
+.idea
+legacy
