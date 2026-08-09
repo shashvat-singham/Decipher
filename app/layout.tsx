@@ -46,31 +46,33 @@ export const metadata: Metadata = {
 function Nav() {
   return (
     <header className="sticky top-0 z-40 border-b border-line-soft/70 bg-ink/70 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <Link href="/" className="group flex items-center gap-2.5">
-          <span className="grid h-8 w-8 place-items-center rounded-lg border border-line bg-panel font-mono text-accent shadow-inner">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:px-5">
+        <Link href="/" className="group flex shrink-0 items-center gap-2 sm:gap-2.5">
+          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg border border-line bg-panel font-mono text-accent shadow-inner">
             &lt;/&gt;
           </span>
-          <span className="font-mono text-[15px] font-semibold tracking-tight">
+          {/* Narrower than a 360px phone there is no room for both the wordmark
+              and the links, and the links are what you came for. */}
+          <span className="hidden font-mono text-[15px] font-semibold tracking-tight min-[360px]:inline">
             Decipher
           </span>
         </Link>
-        <nav className="flex items-center gap-1 text-sm">
+        <nav className="flex items-center gap-0.5 text-[13px] sm:gap-1 sm:text-sm">
           <Link
             href="/workbench"
-            className="rounded-md px-3 py-2 text-fg-dim transition-colors hover:text-fg"
+            className="rounded-md px-2 py-2 text-fg-dim transition-colors hover:text-fg sm:px-3"
           >
             Workbench
           </Link>
           <Link
             href="/#ciphers"
-            className="hidden rounded-md px-3 py-2 text-fg-dim transition-colors hover:text-fg sm:block"
+            className="hidden rounded-md px-2 py-2 text-fg-dim transition-colors hover:text-fg sm:block sm:px-3"
           >
             Ciphers
           </Link>
           <Link
             href="/about"
-            className="rounded-md px-3 py-2 text-fg-dim transition-colors hover:text-fg"
+            className="rounded-md px-2 py-2 text-fg-dim transition-colors hover:text-fg sm:px-3"
           >
             About
           </Link>
@@ -78,7 +80,7 @@ function Nav() {
             href="https://github.com/shashvat-singham/Decipher"
             target="_blank"
             rel="noreferrer"
-            className="ml-1 rounded-md border border-line bg-panel px-3 py-2 text-fg-dim transition-colors hover:border-accent/50 hover:text-fg"
+            className="ml-0.5 rounded-md border border-line bg-panel px-2 py-2 text-fg-dim transition-colors hover:border-accent/50 hover:text-fg sm:ml-1 sm:px-3"
           >
             GitHub
           </a>
