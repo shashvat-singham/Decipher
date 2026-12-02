@@ -1,6 +1,20 @@
+<div align="center">
+<!-- hero -->
+
 # Decipher
 
 **An interactive cryptanalysis workbench that runs entirely in your browser.**
+
+[![Live demo](https://img.shields.io/badge/Live%20demo-decipher--nine.vercel.app-2ea44f?style=for-the-badge&logo=vercel&logoColor=white)](https://decipher-nine.vercel.app)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+<a href="https://decipher-nine.vercel.app"><img src="docs/demo/demo.gif" alt="Decipher in action" width="880"></a>
+
+<sub>Recorded on the live site · <a href="docs/demo/demo.mp4">full-quality video (MP4)</a></sub>
+
+<!-- /hero -->
+</div>
 
 Encrypt, decrypt, and *break* classical ciphers — from Caesar to DES and RSA — with live frequency analysis, automatic cipher detection, and a quadgram-scoring solver that cracks monoalphabetic substitution ciphers with no key at all. Every byte is processed on your own device; nothing is ever uploaded.
 
